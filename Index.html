@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rebelión Contra la Extinción</title>
+  <meta name="description" content="Rebelión Contra la Extinción — movimiento pacífico por la protección del planeta. Únete, actúa, cambia." />
+  <!-- Si vas a verificar en Google Search Console, pega la meta que te den aquí:
+  <meta name="google-site-verification" content="TU_CODIGO_AQUI">
+  -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>REBELIÓN CONTRA LA EXTINCIÓN</h1>
+      <p class="tagline">Un movimiento pacífico. Una generación que actúa.</p>
+      <div class="hero-ctas">
+        <a href="#unete" class="btn primary">ÚNETE</a>
+        <a href="#manifiesto" class="btn ghost">MANIFIESTO</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV (móvil fijo) -->
+  <nav class="nav">
+    <a href="#mision">Misión</a>
+    <a href="#historia">Historia</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#acciones">Acciones</a>
+    <a href="#unete">Únete</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <!-- MISION -->
+    <section id="mision" class="section container">
+      <h2>NUESTRA MISIÓN</h2>
+      <p class="lead">
+        Inspirar, educar y movilizar a comunidades para proteger la vida en la Tierra.
+        Actuamos con creatividad, evidencia científica y firmeza pacífica para frenar la
+        pérdida de especies, la destrucción de hábitats y el colapso climático.
+      </p>
+    </section>
+
+    <!-- HISTORIA -->
+    <section id="historia" class="section alt container">
+      <h2>HISTORIA</h2>
+      <p>
+        Nacimos de conversaciones entre personas comunes: científicos, artistas,
+        estudiantes y vecinos que se negaron a normalizar la pérdida. Empezamos con
+        limpiezas de ríos, talleres y acciones educativas. Hoy somos un movimiento
+        global que combina arte, ciencia y comunidad.
+      </p>
+      <div class="timeline">
+        <div class="item"><strong>2023</strong><span>Primer grupo local y primera limpieza</span></div>
+        <div class="item"><strong>2024</strong><span>Proyecto de reforestación piloto</span></div>
+        <div class="item"><strong>2025</strong><span>Eventos y alianzas internacionales</span></div>
+      </div>
+    </section>
+
+    <!-- OBJETIVOS -->
+    <section id="objetivos" class="section container">
+      <h2>OBJETIVOS</h2>
+      <ul class="cards">
+        <li><h3>Conciencia</h3><p>Educar y difundir información científica clara y accesible.</p></li>
+        <li><h3>Acción</h3><p>Organizar actividades no violentas con impacto local.</p></li>
+        <li><h3>Protección</h3><p>Promover políticas públicas que protejan hábitats y especies.</p></li>
+        <li><h3>Restauración</h3><p>Impulsar proyectos de reforestación y recuperación ecológica.</p></li>
+      </ul>
+    </section>
+
+    <!-- ACCIONES -->
+    <section id="acciones" class="section alt container">
+      <h2>ACCIONES</h2>
+      <p>
+        Nuestras acciones son pacíficas, seguras y legales. Algunas actividades:
+      </p>
+      <ul class="actions-list">
+        <li>Charlas y talleres comunitarios</li>
+        <li>Limpiezas de ríos y costas</li>
+        <li>Reforestación y rescate de fauna local</li>
+        <li>Campañas digitales de concientización</li>
+      </ul>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section container">
+      <h2>GALERÍA</h2>
+      <p class="lead">Imágenes de nuestras acciones y del planeta que defendemos.</p>
+      <div class="gallery">
+        <!-- Si quieres usar imágenes hospedadas en la web, cambia los src -->
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" alt="Bosque">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="Playa limpia">
+        <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?q=80&w=800&auto=format&fit=crop" alt="Reforestación">
+      </div>
+    </section>
+
+    <!-- MANIFIESTO -->
+    <section id="manifiesto" class="section alt container">
+      <h2>MANIFIESTO</h2>
+      <blockquote>
+        Nos levantamos porque la vida importa. No aceptamos la indiferencia ni la resignación.
+        Reclamamos el derecho a un planeta vivo. No somos ruido: somos trabajo, responsabilidad y comunidad.
+      </blockquote>
+      <p class="lead">Si crees esto, ya eres parte de la Rebelión.</p>
+    </section>
+
+    <!-- UNETE / FORM -->
+    <section id="unete" class="section container">
+      <h2>ÚNETE</h2>
+      <p>Deja tus datos y te contactamos con actividades en tu zona.</p>
+
+      <!-- Formulario simple (si quieres que funcione necesitas backend o servicio como Formspree) -->
+      <form class="form-card" action="https://formspree.io/f/your-id" method="POST">
+        <label>Nombre<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Ciudad<input type="text" name="city"></label>
+        <label>Mensaje<textarea name="message"></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Quiero unirme</button>
+          <a href="mailto:contacto@rebelion.org" class="btn ghost">Contactar por email</a>
+        </div>
+      </form>
+      <p class="small">Si no quieres usar un servicio externo, mantenlo como enlace mailto:.</p>
+    </section>
+
+    <!-- EVENTOS -->
+    <section id="eventos" class="section alt container">
+      <h2>EVENTOS PRÓXIMOS</h2>
+      <ul class="events">
+        <li><strong>Limpieza del Río Verde</strong><span>— 20 Mayo 2025 — Parque Central</span></li>
+        <li><strong>Taller: Reforestación urbana</strong><span>— 5 Junio 2025 — Centro Cultural</span></li>
+        <li><strong>Foro comunitario</strong><span>— 25 Junio 2025 — Biblioteca Municipal</span></li>
+      </ul>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section container">
+      <h2>CONTACTO</h2>
+      <p>Correo: <a href="mailto:contacto@rebelionextincion.org">contacto@rebelionextincion.org</a></p>
+      <p>Redes: <a href="#" aria-label="Twitter">Twitter</a> · <a href="#" aria-label="Instagram">Instagram</a></p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Rebelión Contra la Extinción — Movimiento pacífico por el futuro</p>
+      <p class="muted">Hecho por la comunidad • Respeto y pacifismo siempre</p>
+    </div>
+  </footer>
+</body>
+</html>
